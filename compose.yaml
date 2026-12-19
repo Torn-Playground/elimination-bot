@@ -1,9 +1,8 @@
 # Full stack: MariaDB + bot.
 # Required env (see .env.example): DISCORD_TOKEN.
 services:
-    db:
-        image: mariadb:11
     database:
+        image: mariadb:13
         restart: unless-stopped
         environment:
             MARIADB_DATABASE: elimination
