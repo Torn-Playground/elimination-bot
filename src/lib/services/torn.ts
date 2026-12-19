@@ -80,8 +80,7 @@ export async function getUserByDiscordId(discordId: string): Promise<TornUser | 
 
 // Validate a candidate key against Torn and read who owns it.
 export type ApiKeyVerification =
-    | { success: true; owner: KeyOwner }
-    | { success: false; message: string };
+    { success: true; owner: KeyOwner } | { success: false; message: string };
 
 export async function verifyApiKey(apiKey: string): Promise<ApiKeyVerification> {
     const profile = await API_CLIENT.getV2({
