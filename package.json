@@ -21,13 +21,13 @@
     "dependencies": {
         "@sapphire/framework": "^5.5.1",
         "@sapphire/plugin-subcommands": "^7.0.1",
-        "croner": "^10.0.1",
+        "croner": "^11.2.0",
         "dejavu-fonts-ttf": "^2.37.3",
         "discord.js": "^14.28.1",
-        "dotenv": "^17.4.2",
+        "dotenv": "^18.0.10",
         "drizzle-orm": "^0.45.4",
         "mysql2": "^3.27.0",
-        "pureimage": "^0.4.20",
+        "pureimage": "^0.5.0",
         "tornapi-typescript": "^6.28.6"
     },
     "devDependencies": {
