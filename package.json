@@ -17,9 +17,9 @@
     "keywords": [],
     "author": "",
     "license": "ISC",
-    "type": "commonjs",
+    "type": "module",
     "dependencies": {
-        "@sapphire/framework": "^5.5.1",
+        "@sapphire/framework": "^6.0.0",
         "@sapphire/plugin-subcommands": "^7.0.1",
         "croner": "^11.2.0",
         "dejavu-fonts-ttf": "^2.37.3",

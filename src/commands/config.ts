@@ -1,3 +1,4 @@
+import { CommandOptionsRunTypeEnum } from "@sapphire/framework";
 import { Subcommand } from "@sapphire/plugin-subcommands";
 import {
     type AutocompleteInteraction,
@@ -33,7 +34,7 @@ export class ConfigCommand extends Subcommand {
             ...options,
             name: "config",
             description: "Server configuration for the elimination bot",
-            preconditions: ["GuildOnly"],
+            runIn: CommandOptionsRunTypeEnum.GuildAny,
             requiredUserPermissions: ["ManageRoles"],
             subcommands: [
                 {
@@ -210,7 +211,7 @@ export class ConfigCommand extends Subcommand {
         await interaction.deferReply({ flags: [MessageFlags.Ephemeral] });
     }
 
-    // The GuildOnly precondition guarantees a guild context; kept as an explicit boundary check.
+    // The runIn precondition guarantees a guild context; kept as an explicit boundary check.
     private requiredGuild(interaction: { guild: Guild | null }): Guild {
         const guild = interaction.guild;
         if (!guild) {

@@ -13,7 +13,7 @@ async function main(): Promise<void> {
 
     const client = new SapphireClient({
         intents: [GatewayIntentBits.Guilds, GatewayIntentBits.GuildMembers],
-        baseUserDirectory: __dirname,
+        baseUserDirectory: import.meta.dir,
         loadMessageCommandListeners: false,
     });
 

@@ -1,4 +1,4 @@
-import { Command } from "@sapphire/framework";
+import { Command, CommandOptionsRunTypeEnum } from "@sapphire/framework";
 import { type ChatInputCommandInteraction, GuildMember } from "discord.js";
 import { TORN_VERIFY_URL } from "../config";
 import { formatSuccessMessage, verify } from "../lib/services/verification";
@@ -9,7 +9,7 @@ export class VCommand extends Command {
             ...options,
             name: "v",
             description: "Verify your Torn account and sync roles.",
-            preconditions: ["GuildOnly"],
+            runIn: CommandOptionsRunTypeEnum.GuildAny,
         });
     }
 

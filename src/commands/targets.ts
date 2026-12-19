@@ -1,4 +1,4 @@
-import { container } from "@sapphire/framework";
+import { CommandOptionsRunTypeEnum, container } from "@sapphire/framework";
 import { Subcommand } from "@sapphire/plugin-subcommands";
 import {
     type AutocompleteInteraction,
@@ -66,7 +66,7 @@ export class TargetsCommand extends Subcommand {
             ...options,
             name: "targets",
             description: "Configure the elimination targets board",
-            preconditions: ["GuildOnly"],
+            runIn: CommandOptionsRunTypeEnum.GuildAny,
             requiredUserPermissions: ["ManageGuild"],
             subcommands: [
                 {

@@ -1,3 +1,4 @@
+import { CommandOptionsRunTypeEnum } from "@sapphire/framework";
 import { Subcommand } from "@sapphire/plugin-subcommands";
 import {
     type AutocompleteInteraction,
@@ -38,7 +39,7 @@ export class VerifyCommand extends Subcommand {
             ...options,
             name: "verify",
             description: "Verification commands",
-            preconditions: ["GuildOnly"],
+            runIn: CommandOptionsRunTypeEnum.GuildAny,
             requiredUserPermissions: ["ManageRoles"],
             subcommands: [
                 { name: "member", chatInputRun: "chatInputMember" },
@@ -106,7 +107,7 @@ export class VerifyCommand extends Subcommand {
     public async chatInputMember(interaction: Subcommand.ChatInputCommandInteraction) {
         await interaction.deferReply();
         const guild = interaction.guild;
-        if (!guild) return; // GuildOnly precondition
+        if (!guild) return; // runIn precondition
 
         const targetUser = interaction.options.getUser("target", true);
         let targetMember: GuildMember;
@@ -240,7 +241,7 @@ export class VerifyCommand extends Subcommand {
     public async chatInputValidate(interaction: Subcommand.ChatInputCommandInteraction) {
         await interaction.deferReply({ flags: [MessageFlags.Ephemeral] });
         const guild = interaction.guild;
-        if (!guild) return; // GuildOnly precondition
+        if (!guild) return; // runIn precondition
 
         const teamName = interaction.options.getString("team", true).trim();
         const mapping = await findTeamRole(guild.id, teamName);
