@@ -36,7 +36,7 @@ const RETRYABLE_ERROR_CODES = new Set([
     TornApiError.BACKEND_ERROR_OCCURRED,
 ]);
 
-function toTornUser(data: TornV2UserData): TornUser | null {
+export function toTornUser(data: TornV2UserData): TornUser | null {
     if (!data.profile) return null;
 
     let team: string | undefined;
