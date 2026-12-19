@@ -29,4 +29,3 @@ jobs:
 
             - name: Build as test
               run: bun run build
-
