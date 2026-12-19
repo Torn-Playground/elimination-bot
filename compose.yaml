@@ -3,6 +3,7 @@
 services:
     db:
         image: mariadb:11
+    database:
         restart: unless-stopped
         environment:
             MARIADB_DATABASE: elimination
