@@ -33,7 +33,7 @@
         "tornapi-typescript": "^6.28.6"
     },
     "devDependencies": {
-        "@biomejs/biome": "^2.6.11",
+        "@biomejs/biome": "^2.6.12",
         "@types/bun": "^1.5.0",
         "drizzle-kit": "^0.31.11",
         "typescript": "^7.1.2"
