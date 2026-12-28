@@ -30,7 +30,7 @@
         "drizzle-orm": "^0.45.4",
         "mysql2": "^3.27.0",
         "pureimage": "^0.5.0",
-        "tornapi-typescript": "^6.28.6"
+        "tornapi-typescript": "^6.29.2"
     },
     "devDependencies": {
         "@biomejs/biome": "^2.6.12",
