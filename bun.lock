@@ -14,7 +14,7 @@
         "drizzle-orm": "^0.45.4",
         "mysql2": "^3.27.0",
         "pureimage": "^0.5.0",
-        "tornapi-typescript": "^6.28.6",
+        "tornapi-typescript": "^6.29.2",
       },
       "devDependencies": {
         "@biomejs/biome": "^2.6.12",
@@ -265,7 +265,7 @@
 
     "tiny-inflate": ["tiny-inflate@1.0.3", "", {}, "sha512-pkY1fj1cKHb2seWDy0B16HeWyczlJA9/WW3u3c4z/NiWDsO3DOU5D7nhTLE9CF0yXv/QZFY7sEJmj24dK+Rrqw=="],
 
-    "tornapi-typescript": ["tornapi-typescript@6.28.6", "", {}, "sha512-Ji0kVey63ZyHgF6kf3+L5AaIEcf6oLeUivs5OI6TQ9tOGENjMcqmXJ0fKL9UgRcvshNiXvtEq7T8gUAM1RqsvA=="],
+    "tornapi-typescript": ["tornapi-typescript@6.29.2", "", {}, "sha512-EQly0UlH58r7+hhxCRztsEKrfzPn109J6cfVOjqvxxPiwhugiR2kgePKTPcECAPLsbNvI06oHtVFbCWeFlfYjw=="],
 
     "ts-mixer": ["ts-mixer@6.0.4", "", {}, "sha512-ufKpbmrugz5Aou4wcr5Wc1UUFWOLhq+Fm6qa6P0w0K5Qw2yhaUoiWszhCVuNQyNwrlGiscHOmqYoAox1PtvgjA=="],
 
