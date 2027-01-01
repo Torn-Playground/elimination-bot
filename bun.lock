@@ -7,7 +7,7 @@
       "dependencies": {
         "@sapphire/framework": "^6.0.0",
         "@sapphire/plugin-subcommands": "^7.0.1",
-        "croner": "^11.2.1",
+        "croner": "^11.2.2",
         "dejavu-fonts-ttf": "^2.37.3",
         "discord.js": "^14.29.0",
         "dotenv": "^18.0.10",
@@ -203,7 +203,7 @@
 
     "bun-types": ["bun-types@1.5.0", "", { "dependencies": { "@types/node": "*", "undici-types": "*" } }, "sha512-HRxf3tNMrtEtkN0nxmBQYyMGxXufB67mFDxuDqxjvBsPsl7w1sdegPZbB7m8I57YhK+wMCNQt3yaKI4NFATr6w=="],
 
-    "croner": ["croner@11.2.1", "", {}, "sha512-hjI6YpuuHXKEuNp6JvNqqtz0KUxgTFGBoqQQ9A77kN5kF+INZdQoqFI9J7nQF8H9LXK/vKMVBt27X2qSljrd5A=="],
+    "croner": ["croner@11.2.2", "", {}, "sha512-Yb8+4TPcXvRV8Ssz4SKSmLrn7C+C9l+W4L97fTLoTp1wH9Z9rPv/9dFqTYgJjkmSbu3WNKa/67ZLiQhl/BcVEQ=="],
 
     "dejavu-fonts-ttf": ["dejavu-fonts-ttf@2.37.3", "", {}, "sha512-f1hd7jJbeQa1VWcw+K2KrTXS50zTMaHpVC4XIKJpNcDeYR5ajMtj/iLlQDYNvLOKamUB3ARVVCf79lNwNVztSQ=="],
 
